@@ -1,0 +1,1 @@
+Naprawiono błąd z generowaniem pliku. Jeśli nie został wygenerowany event przyciskiem new, to funkcja nie utworzy pustego pliku ale wyświetli odpowiedni komunikat.
