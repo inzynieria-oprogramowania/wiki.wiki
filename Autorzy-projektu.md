@@ -12,6 +12,4 @@ Karol Czernuszka
 
 Brunon Bortkiewicz
 
-Tomasz Wróbel
-
 Maciej Markowski
