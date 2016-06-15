@@ -8,6 +8,8 @@ Kamil Kozak
 
 Brunon Bortkiewicz
 
+**Wsparcie techniczne**
+
 Artur Małkowski
 
 Tobiasz Gabler
