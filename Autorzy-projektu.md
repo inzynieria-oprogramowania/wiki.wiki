@@ -12,6 +12,8 @@ Brunon Bortkiewicz
 
 Artur Małkowski
 
+**Programiści**
+
 Tobiasz Gabler
 
 Damian Ficner
