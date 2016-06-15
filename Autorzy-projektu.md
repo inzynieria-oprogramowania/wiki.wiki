@@ -20,6 +20,6 @@ Damian Ficner
 
 Karol Czernuszka
 
-**Wiki i wsparcie techniczne**
+**Wiki**
 
 Maciej Markowski
