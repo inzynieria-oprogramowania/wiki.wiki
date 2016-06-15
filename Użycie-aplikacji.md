@@ -1,0 +1,3 @@
+## Jak używać aplikacji?
+
+Najpierw użytkownik musi wejść na stronę http://projekt-io.cba.pl/main.php, po czym kopiuje swój plan zajęć ze strony www.plan.uz.zgora.pl. Teraz wklejamy link z planem zajęć w miejsce URL i podajemy datę wydarzenia. Następnie klikamy "New" by utworzyć nowe wydarzenie, potem "Generate iCal", gdzie generujemy kalendarz. Na końcu naciskamy "Download iCal" i wybieramy miejsce zapisu pliku w formacie .ics. 
